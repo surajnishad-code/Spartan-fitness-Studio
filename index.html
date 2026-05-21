@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Spartan Fitness Studio — Elite training, certified coaches, and transformative fitness in a premium gym environment.">
+  <meta name="keywords" content="gym, fitness, personal training, strength training, Spartan Fitness Studio">
+  <title>Spartan Fitness Studio | Unleash Your Inner Spartan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-dumbbell"></i></span>
+        <span class="logo-text">Spartan <strong>Fitness</strong></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#join" class="nav-link">Join Now</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu outside navbar so fixed positioning covers full viewport -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-nav-links">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#services" class="mobile-nav-link">Services</a>
+      <a href="#pricing" class="mobile-nav-link">Pricing</a>
+      <a href="#join" class="mobile-nav-link">Join Now</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="glow-circle glow-1"></div>
+        <div class="glow-circle glow-2"></div>
+        <div class="glow-circle glow-3"></div>
+        <div class="particles"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content reveal">
+          <p class="hero-tag">Elite Fitness Redefined</p>
+          <h1 class="hero-title">UNLEASH YOUR<br><span class="text-red">INNER SPARTAN</span></h1>
+          <p class="hero-subtitle">Transform your body, discipline your mind, and achieve elite fitness with Spartan Fitness Studio.</p>
+          <div class="hero-cta">
+            <a href="#join" class="btn btn-primary">Join Now</a>
+            <a href="#pricing" class="btn btn-outline">View Plans</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-card float-card">
+              <span class="stat-number" data-target="500">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Members</span>
+            </div>
+            <div class="stat-card float-card delay-1">
+              <span class="stat-number" data-target="10">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Trainers</span>
+            </div>
+            <div class="stat-card float-card delay-2">
+              <span class="stat-number">24</span><span class="stat-suffix">/7</span>
+              <span class="stat-label">Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-2">
+          <div class="visual-panel">
+            <div class="visual-shape shape-1"></div>
+            <div class="visual-shape shape-2"></div>
+            <div class="visual-shape shape-3"></div>
+            <div class="visual-icon main-icon">
+              <i class="fa-solid fa-dumbbell"></i>
+            </div>
+            <div class="visual-icon icon-2"><i class="fa-solid fa-heart-pulse"></i></div>
+            <div class="visual-icon icon-3"><i class="fa-solid fa-fire-flame-curved"></i></div>
+            <div class="visual-icon icon-4"><i class="fa-solid fa-bolt"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down">
+        <span class="scroll-mouse"></span>
+        <span class="scroll-text">Scroll</span>
+      </a>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- About -->
+    <section class="about section" id="about">
+      <div class="container about-container">
+        <div class="about-visual reveal-left">
+          <div class="about-block">
+            <div class="about-gradient-border"></div>
+            <div class="about-icons">
+              <i class="fa-solid fa-dumbbell"></i>
+              <i class="fa-solid fa-person-running"></i>
+              <i class="fa-solid fa-medal"></i>
+            </div>
+            <div class="about-pattern"></div>
+          </div>
+        </div>
+
+        <div class="about-content reveal-right">
+          <span class="section-tag">Who We Are</span>
+          <h2 class="section-title">About <span class="text-red">Spartan Fitness</span></h2>
+          <p class="section-text">At Spartan Fitness Studio, we forge champions. Our premium facility blends cutting-edge equipment, expert coaching, and an atmosphere built for those who refuse to settle for average.</p>
+          <p class="section-text">Whether you're starting your journey or pushing past plateaus, our team delivers personalized programs designed to unlock your full potential.</p>
+          <ul class="about-list">
+            <li><i class="fa-solid fa-check"></i> Certified Trainers</li>
+            <li><i class="fa-solid fa-check"></i> Modern Equipment</li>
+            <li><i class="fa-solid fa-check"></i> Personalized Workout Plans</li>
+            <li><i class="fa-solid fa-check"></i> Nutrition Guidance</li>
+            <li><i class="fa-solid fa-check"></i> Flexible Timings</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Services -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What We Offer</span>
+          <h2 class="section-title">Our <span class="text-red">Services</span></h2>
+          <p class="section-text centered">Elite programs crafted for every fitness goal — no shortcuts, only results.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-dumbbell"></i></div>
+            <h3>Strength Training</h3>
+            <p>Build raw power with progressive overload programs and expert form coaching.</p>
+          </article>
+          <article class="service-card reveal delay-1">
+            <div class="service-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h3>Cardio Fitness</h3>
+            <p>Boost endurance and cardiovascular health with high-intensity cardio sessions.</p>
+          </article>
+          <article class="service-card reveal delay-2">
+            <div class="service-icon"><i class="fa-solid fa-weight-scale"></i></div>
+            <h3>Weight Loss Programs</h3>
+            <p>Science-backed fat loss strategies combining training, nutrition, and accountability.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-user-tie"></i></div>
+            <h3>Personal Training</h3>
+            <p>One-on-one sessions tailored to your body, goals, and schedule.</p>
+          </article>
+          <article class="service-card reveal delay-1">
+            <div class="service-icon"><i class="fa-solid fa-apple-whole"></i></div>
+            <h3>Nutrition Coaching</h3>
+            <p>Fuel your transformation with customized meal plans and macro guidance.</p>
+          </article>
+          <article class="service-card reveal delay-2">
+            <div class="service-icon"><i class="fa-solid fa-person-walking"></i></div>
+            <h3>Functional Training</h3>
+            <p>Improve mobility, stability, and real-world athletic performance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Pricing -->
+    <section class="pricing section" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Membership</span>
+          <h2 class="section-title">Pricing <span class="text-red">Plans</span></h2>
+          <p class="section-text centered">Choose the plan that matches your ambition. Upgrade anytime.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <h3>Basic Plan</h3>
+            <div class="price"><span class="currency">$</span><span class="amount">29</span><span class="period">/mo</span></div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check"></i> Gym Access</li>
+              <li><i class="fa-solid fa-check"></i> Locker Facility</li>
+              <li><i class="fa-solid fa-check"></i> Group Classes</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Trainer Guidance</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Diet Plans</li>
+            </ul>
+            <a href="#join" class="btn btn-outline btn-block">Join Now</a>
+          </article>
+
+          <article class="pricing-card popular reveal delay-1">
+            <span class="popular-badge">Most Popular</span>
+            <h3>Pro Plan</h3>
+            <div class="price"><span class="currency">$</span><span class="amount">59</span><span class="period">/mo</span></div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check"></i> Gym Access</li>
+              <li><i class="fa-solid fa-check"></i> Trainer Guidance</li>
+              <li><i class="fa-solid fa-check"></i> Diet Plans</li>
+              <li><i class="fa-solid fa-check"></i> Group Classes</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Personal Coaching</li>
+            </ul>
+            <a href="#join" class="btn btn-primary btn-block">Join Now</a>
+          </article>
+
+          <article class="pricing-card reveal delay-2">
+            <h3>Elite Plan</h3>
+            <div class="price"><span class="currency">$</span><span class="amount">99</span><span class="period">/mo</span></div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check"></i> Gym Access</li>
+              <li><i class="fa-solid fa-check"></i> Trainer Guidance</li>
+              <li><i class="fa-solid fa-check"></i> Diet Plans</li>
+              <li><i class="fa-solid fa-check"></i> Personal Coaching</li>
+              <li><i class="fa-solid fa-check"></i> Unlimited Sessions</li>
+            </ul>
+            <a href="#join" class="btn btn-outline btn-block">Join Now</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Join Form -->
+    <section class="join section" id="join">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Become a Member</span>
+          <h2 class="section-title">Join <span class="text-red">Now</span></h2>
+          <p class="section-text centered">Start your transformation today. Fill out the form and our team will reach out within 24 hours.</p>
+        </div>
+
+        <form class="join-form reveal" id="joinForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="fullName" name="fullName" placeholder=" " required autocomplete="name">
+              <label for="fullName">Full Name</label>
+              <span class="error-msg" id="fullNameError"></span>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" placeholder=" " required autocomplete="email">
+              <label for="email">Email Address</label>
+              <span class="error-msg" id="emailError"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="tel" id="phone" name="phone" placeholder=" " required autocomplete="tel">
+              <label for="phone">Phone Number</label>
+              <span class="error-msg" id="phoneError"></span>
+            </div>
+            <div class="form-group">
+              <select id="fitnessGoal" name="fitnessGoal" required>
+                <option value="" disabled selected></option>
+                <option value="weight-loss">Weight Loss</option>
+                <option value="muscle-gain">Muscle Gain</option>
+                <option value="endurance">Endurance</option>
+                <option value="general-fitness">General Fitness</option>
+                <option value="athletic-performance">Athletic Performance</option>
+              </select>
+              <label for="fitnessGoal">Fitness Goal</label>
+              <span class="error-msg" id="fitnessGoalError"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <select id="membershipPlan" name="membershipPlan" required>
+              <option value="" disabled selected></option>
+              <option value="basic">Basic Plan — $29/mo</option>
+              <option value="pro">Pro Plan — $59/mo</option>
+              <option value="elite">Elite Plan — $99/mo</option>
+            </select>
+            <label for="membershipPlan">Membership Plan</label>
+            <span class="error-msg" id="membershipPlanError"></span>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="4" placeholder=" "></textarea>
+            <label for="message">Message (Optional)</label>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Submit</button>
+            <button type="reset" class="btn btn-outline">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Success Popup -->
+    <div class="popup-overlay" id="popupOverlay">
+      <div class="popup" id="successPopup">
+        <div class="popup-icon"><i class="fa-solid fa-circle-check"></i></div>
+        <h3>Welcome, Spartan!</h3>
+        <p>Your membership request has been submitted successfully. We'll contact you shortly.</p>
+        <button class="btn btn-primary" id="closePopup">Got It</button>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- Testimonials -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Member Stories</span>
+          <h2 class="section-title">What Our <span class="text-red">Spartans</span> Say</h2>
+        </div>
+
+        <div class="testimonial-slider reveal">
+          <div class="testimonial-viewport">
+            <div class="testimonial-track" id="testimonialTrack">
+            <article class="testimonial-card active">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Best gym experience ever. The atmosphere pushes you to give your all every single session."</p>
+              <div class="testimonial-author">
+                <div class="avatar">JM</div>
+                <div>
+                  <strong>James Mitchell</strong>
+                  <span>Member since 2024</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Amazing trainers and atmosphere. I lost 15kg in 4 months and gained confidence I never had."</p>
+              <div class="testimonial-author">
+                <div class="avatar">SR</div>
+                <div>
+                  <strong>Sarah Rodriguez</strong>
+                  <span>Pro Member</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card">
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+              <p class="testimonial-text">"The transformation journey was incredible. Spartan Fitness isn't just a gym — it's a lifestyle upgrade."</p>
+              <div class="testimonial-author">
+                <div class="avatar">DK</div>
+                <div>
+                  <strong>David Kim</strong>
+                  <span>Elite Member</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="testimonial-controls">
+            <button class="slider-btn" id="prevBtn" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-btn" id="nextBtn" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+      <div class="cta-glow"></div>
+      <div class="container cta-container reveal">
+        <h2>YOUR TRANSFORMATION STARTS TODAY</h2>
+        <a href="#join" class="btn btn-cta pulse">JOIN SPARTAN FITNESS</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-icon"><i class="fa-solid fa-dumbbell"></i></span>
+          <span class="logo-text">Spartan <strong>Fitness</strong></span>
+        </a>
+        <p>Elite fitness for those who demand excellence. Train like a Spartan, live like a champion.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#join">Join Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i> 123 Warrior Street, Fitness City</li>
+          <li><i class="fa-solid fa-phone"></i> +1 (555) 123-4567</li>
+          <li><i class="fa-solid fa-envelope"></i> info@spartanfitness.com</li>
+          <li><i class="fa-solid fa-clock"></i> Mon–Sun: 5AM – 11PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Spartan Fitness Studio. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
